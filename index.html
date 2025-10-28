@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Invite-only landing page teasing a secret PDF for building a $5,000/mo sales funnel." />
+  <title>Secret Funnel PDF | VideoLP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="warning-bar">
+    <span class="warning-bar__label">Warning:</span>
+    <span>This page is invite only. Please leave now if you weren’t sent here directly by the author.</span>
+  </header>
+
+  <main class="hero">
+    <div class="hero__container">
+      <div class="headline">
+        <h1>
+          <span class="highlight">Secret PDF Document</span> exposes the entire truth about building a
+          <span class="highlight highlight--value">$5,000/mo Sales Funnel</span> in as little as
+          <span class="highlight highlight--time">10 Days from Now</span>.
+        </h1>
+        <p class="headline__sub">Get the exact offer, messaging, and conversion assets responsible for predictable monthly revenue.</p>
+        <p class="headline__note">Specific offer + value = equation that scales even if you’re starting from zero.</p>
+      </div>
+
+      <div class="hero__grid">
+        <section class="step" aria-label="Step 1">
+          <div class="step__number">1</div>
+          <h2 class="step__title">Watch this micro intro video</h2>
+          <p class="step__copy">See how the framework works and why even tiny audiences are turning it into $5k+ months.</p>
+        </section>
+
+        <section class="video-card" aria-label="Intro video">
+          <div class="video-card__note">Enter your email to unlock the intro video and secret PDF.</div>
+          <div class="video-card__frame" role="button" aria-label="Play intro video">
+            <div class="video-card__play"></div>
+          </div>
+          <form class="video-card__form">
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" type="email" name="email" placeholder="Enter your best email" required />
+            <button type="submit">Unlock Access</button>
+          </form>
+          <p class="video-card__privacy">We’ll send the PDF link instantly. Zero spam.</p>
+        </section>
+
+        <section class="step step--right" aria-label="Step 2">
+          <div class="step__number">2</div>
+          <h2 class="step__title">Click the button to download the secret PDF</h2>
+          <p class="step__copy">Follow along with the video and use the PDF checklist to deploy your funnel in record time.</p>
+        </section>
+      </div>
+
+      <a id="download" class="cta-button" href="#" role="button">Download the Secret PDF</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> VideoLP. Invite-only release.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
